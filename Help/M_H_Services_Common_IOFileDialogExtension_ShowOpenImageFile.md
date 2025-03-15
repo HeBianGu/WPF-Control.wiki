@@ -1,0 +1,42 @@
+# ShowOpenImageFile 方法
+https://github.com/HeBianGu/WPF-Control
+
+\[缺少 "M:H.Services.Common.IOFileDialogExtension.ShowOpenImageFile(H.Services.Common.IIOFileDialogService,System.Action{System.String},System.Action{H.Services.Common.IIOFileDialogOption})" 的 &lt;summary&gt; 文档\]
+
+
+
+## Definition
+**命名空间：** <a href="N_H_Services_Common">H.Services.Common</a>  
+**程序集：** H.Services.Common (在 H.Services.Common.dll 中) 版本：1.0.3+58daf524b91f25bbf55d2f64e549e4224fcf9802
+
+**C#**
+``` C#
+public static string ShowOpenImageFile(
+	this IIOFileDialogService dialog,
+	Action<string> sumitAction = null,
+	Action<IIOFileDialogOption> optionAction = null
+)
+```
+
+
+
+#### 参数
+<dl><dt>  <a href="T_H_Services_Common_IIOFileDialogService">IIOFileDialogService</a></dt><dd>\[缺少 "M:H.Services.Common.IOFileDialogExtension.ShowOpenImageFile(H.Services.Common.IIOFileDialogService,System.Action{System.String},System.Action{H.Services.Common.IIOFileDialogOption})" 的 &lt;param name="dialog"/&gt; 文档\]</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.action-1" target="_blank" rel="noopener noreferrer">Action</a>(<a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a>)  (Optional)</dt><dd>\[缺少 "M:H.Services.Common.IOFileDialogExtension.ShowOpenImageFile(H.Services.Common.IIOFileDialogService,System.Action{System.String},System.Action{H.Services.Common.IIOFileDialogOption})" 的 &lt;param name="sumitAction"/&gt; 文档\]</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.action-1" target="_blank" rel="noopener noreferrer">Action</a>(<a href="T_H_Services_Common_IIOFileDialogOption">IIOFileDialogOption</a>)  (Optional)</dt><dd>\[缺少 "M:H.Services.Common.IOFileDialogExtension.ShowOpenImageFile(H.Services.Common.IIOFileDialogService,System.Action{System.String},System.Action{H.Services.Common.IIOFileDialogOption})" 的 &lt;param name="optionAction"/&gt; 文档\]</dd></dl>
+
+#### 返回值
+<a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a>  
+\[缺少 "M:H.Services.Common.IOFileDialogExtension.ShowOpenImageFile(H.Services.Common.IIOFileDialogService,System.Action{System.String},System.Action{H.Services.Common.IIOFileDialogOption})" 的 &lt;returns&gt; 文档\]
+
+#### 备注
+在 Visual Basic 和 C# 中，这个方法可以当成为类型 <a href="T_H_Services_Common_IIOFileDialogService">IIOFileDialogService</a> 的实例方法来调用。在采用实例方法语法调用这个方法时，请省略第一个参数。请参考 <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">
+
+扩展方法 (Visual Basic)</a> 或 <a href="https://docs.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/extension-methods" target="_blank" rel="noopener noreferrer">
+
+扩展方法 (C# 编程指南)</a> 获取更多信息。
+
+## 参见
+
+
+#### 引用
+<a href="T_H_Services_Common_IOFileDialogExtension">IOFileDialogExtension 类</a>  
+<a href="N_H_Services_Common">H.Services.Common 命名空间</a>  
