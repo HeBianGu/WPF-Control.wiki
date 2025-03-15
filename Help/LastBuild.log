@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2024.12.21.0" projectFile="H:\Github\WPF-Control\Document\sdcl.shfbproj" started="2025/3/15 23:20:33">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2024.12.21.0" projectFile="H:\Github\WPF-Control.wiki\default.shfbproj" started="2025/3/15 23:59:30">
 <buildStep step="Initializing">
 The Sandcastle tools are located in &#39;E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder&#39;
 Locating components in the following folder(s):
-    H:\Github\WPF-Control\Document
+    H:\Github\WPF-Control.wiki
     C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins
     E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components
 Using framework reflection data for &#39;.NET Core/.NET Standard/.NET 5.0+&#39; located in &#39;E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NET&#39;
-Using presentation style &#39;Markdown&#39; located in &#39;E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown&#39;
+Using presentation style &#39;Default2022&#39; located in &#39;E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022&#39;
+Loading and initializing plug-ins...
+Additional Content Only plug-in is disabled and will not be loaded
+Website Table of Contents Generator Version 2024.12.21.0
+Copyright &#169; 2006-2024, Eric Woodruff, All Rights Reserved
 -------------------------------
 Clearing any prior web/markdown output...
 </buildStep>
@@ -16,35 +20,38 @@ Validating and copying documentation source information
 Source: H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Services.Common.dll
     Found assembly &#39;H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Services.Common.dll&#39;
 Source: H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Services.Common.xml
-Source: H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Mvvm.dll
-    Found assembly &#39;H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Mvvm.dll&#39;
-Source: H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Mvvm.xml
+Source: H:\Github\WPF-Control\Source\Providers\H.Mvvm\bin\Debug\net7.0-windows\H.Mvvm.dll
+    Found assembly &#39;H:\Github\WPF-Control\Source\Providers\H.Mvvm\bin\Debug\net7.0-windows\H.Mvvm.dll&#39;
+Source: H:\Github\WPF-Control\Source\Providers\H.Mvvm\bin\Debug\net7.0-windows\H.Mvvm.xml
+
+References to include:
+    H.Mvvm
 
 Copying XML comments files
-    H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Services.Common.xml -&gt; H:\Github\WPF-Control\Document\Help\Working\H.Services.Common.xml
-    H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Mvvm.xml -&gt; H:\Github\WPF-Control\Document\Help\Working\H.Mvvm.xml
+    H:\Github\WPF-Control\Source\Services\H.Services.Common\bin\Debug\net7.0-windows\H.Services.Common.xml -&gt; H:\Github\WPF-Control.wiki\Help\Working\H.Services.Common.xml
+    H:\Github\WPF-Control\Source\Providers\H.Mvvm\bin\Debug\net7.0-windows\H.Mvvm.xml -&gt; H:\Github\WPF-Control.wiki\Help\Working\H.Mvvm.xml
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (zh-CN, 中文(简体，中国))...
-    Last step completed in 00:00:00.0010
+    Last step completed in 00:00:00.0000
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0000
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
-[h:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-ff101b90-d7bc-4709-9d76-b82eee17e36f.proj]
-鐢熸垚鍚姩鏃堕棿涓?2025/3/15 23:20:34銆?
+[h:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-e11eb0a0-a83e-4e58-8de6-76fde41e8bef.proj]
+鐢熸垚鍚姩鏃堕棿涓?2025/3/15 23:59:30銆?
 
-鑺傜偣 1 涓婄殑椤圭洰鈥淗:\Github\WPF-Control\Document\Help\Working\GenerateRefInfo-ff101b90-d7bc-4709-9d76-b82eee17e36f.proj鈥?榛樿鐩爣)銆?
+鑺傜偣 1 涓婄殑椤圭洰鈥淗:\Github\WPF-Control.wiki\Help\Working\GenerateRefInfo-e11eb0a0-a83e-4e58-8de6-76fde41e8bef.proj鈥?榛樿鐩爣)銆?
 PrepareForBuild:
   姝ｅ湪鍒涘缓鐩綍鈥渙bj\Debug\鈥濄€?
 GenerateRefInfo:
   Microsoft.Build (v17.10.4+10fbfbf2eeb0597fdc1f600d87d38c7f57317bdc)
   漏 Microsoft Corporation. All rights reserved.
   No source code context base path specified.  Source context information is unavailable.
-  Loaded 2 assemblies for reflection and 1 dependency assemblies.
+  Loaded 2 assemblies for reflection and 104 dependency assemblies.
   Using framework redirect &#39;System.Xaml, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39; in place of &#39;System.Xaml, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39;
   Using framework redirect &#39;System.ObjectModel, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.ObjectModel, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
   Using framework redirect &#39;PresentationCore, Version=8.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35&#39; in place of &#39;PresentationCore, Version=7.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35&#39;
@@ -65,27 +72,44 @@ GenerateRefInfo:
   Using framework redirect &#39;System.ComponentModel.TypeConverter, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.ComponentModel.TypeConverter, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
   Using framework redirect &#39;System.Collections, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Collections, Version=7.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
   Using framework redirect &#39;System.ComponentModel, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.ComponentModel, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
-  Wrote information on 5 namespaces, 206 types, and 789 members
+  Wrote information on 5 namespaces, 203 types, and 749 members
   Merging duplicate type and member information
   Merged 0 duplicate type(s) and 0 duplicate member(s)
-宸插畬鎴愮敓鎴愰」鐩€淗:\Github\WPF-Control\Document\Help\Working\GenerateRefInfo-ff101b90-d7bc-4709-9d76-b82eee17e36f.proj鈥?榛樿鐩爣)鐨勬搷浣溿€?
-    Last step completed in 00:00:00.4820
+宸插畬鎴愮敓鎴愰」鐩€淗:\Github\WPF-Control.wiki\Help\Working\GenerateRefInfo-e11eb0a0-a83e-4e58-8de6-76fde41e8bef.proj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+    Last step completed in 00:00:00.5190
 </buildStep>
 <buildStep step="ApplyDocumentModel">
 Applying document model to reflection output...
-    Last step completed in 00:00:00.0320
+    Last step completed in 00:00:00.0280
 </buildStep>
 <buildStep step="AddApiTopicFilenames">
 Adding topic filenames to API members...
+    Unique name M_H_Mvvm_DisplayCommand__ctor_1 generated for M:H.Mvvm.DisplayCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object})
+    Unique name M_H_Mvvm_DisplayCommand_1__ctor_1 generated for M:H.Mvvm.DisplayCommand`1.#ctor(System.Action{`0},System.Predicate{`0})
+    Unique name M_H_Mvvm_InvokeCommand__ctor_1 generated for M:H.Mvvm.InvokeCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object})
+    Unique name M_H_Mvvm_InvokeCommand__ctor_2 generated for M:H.Mvvm.InvokeCommand.#ctor(System.Action{H.Mvvm.IInvokeCommand,System.Object})
+    Unique name M_H_Mvvm_InvokeCommand__ctor_3 generated for M:H.Mvvm.InvokeCommand.#ctor(System.Action{H.Mvvm.IInvokeCommand,System.Object},System.Func{H.Mvvm.IInvokeCommand,System.Object,System.Boolean})
+    Unique name M_H_Mvvm_InvokeCommand_op_Implicit_1 generated for M:H.Mvvm.InvokeCommand.op_Implicit(System.Action{H.Mvvm.IInvokeCommand,System.Object})~H.Mvvm.InvokeCommand
+    Unique name M_H_Mvvm_RelayCommand__ctor_1 generated for M:H.Mvvm.RelayCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object})
+    Unique name M_H_Mvvm_RelayCommand_1__ctor_1 generated for M:H.Mvvm.RelayCommand`1.#ctor(System.Action{`0},System.Predicate{`0})
+    Unique name M_H_Mvvm_RoutedEventArgs_1__ctor_1 generated for M:H.Mvvm.RoutedEventArgs`1.#ctor(System.Windows.RoutedEvent,System.Object,`0)
+    Unique name M_H_Mvvm_RoutedEventArgs_1__ctor_2 generated for M:H.Mvvm.RoutedEventArgs`1.#ctor(`0)
+    Unique name M_H_Services_Common_IOFileDialogExtension_ShowOpenFile_1 generated for M:H.Services.Common.IOFileDialogExtension.ShowOpenFile(H.Services.Common.IIOFileDialogService,System.Action{H.Services.Common.IIOFileDialogOption},System.String[])
+    Unique name M_H_Services_Common_IOFileDialogExtension_ShowOpenFile_2 generated for M:H.Services.Common.IOFileDialogExtension.ShowOpenFile(H.Services.Common.IIOFileDialogService,System.Action{System.String},System.Action{H.Services.Common.IIOFileDialogOption})
+    Unique name M_H_Services_Common_IOFileDialogExtension_ShowOpenFiles_1 generated for M:H.Services.Common.IOFileDialogExtension.ShowOpenFiles(H.Services.Common.IIOFileDialogService,System.Action{System.String[]},System.Action{H.Services.Common.IIOFileDialogOption})
+    Unique name M_H_Services_Common_IZoombox_Zoom_1 generated for M:H.Services.Common.IZoombox.Zoom(System.Double,System.Windows.Point)
+    Unique name M_H_Services_Common_IZoombox_ZoomTo_1 generated for M:H.Services.Common.IZoombox.ZoomTo(System.Double,System.Windows.Point)
+    Unique name M_H_Services_Common_IZoombox_ZoomTo_2 generated for M:H.Services.Common.IZoombox.ZoomTo(System.Windows.Point)
+    Unique name M_H_Services_Common_IZoombox_ZoomTo_3 generated for M:H.Services.Common.IZoombox.ZoomTo(System.Windows.Rect)
     Last step completed in 00:00:00.0170
 </buildStep>
 <buildStep step="GenerateApiTopicManifest">
 Generating API topic manifest...
-    Last step completed in 00:00:00.0100
+    Last step completed in 00:00:00.0140
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0110
+    Last step completed in 00:00:00.0080
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -99,38 +123,31 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file for API content...
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.0280
+    Last step completed in 00:00:00.0160
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
-    Last step completed in 00:00:00.0236
+    Last step completed in 00:00:00.0180
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0020
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
-H:\Github\WPF-Control\Document\Help\Working\BuildAssembler.config
+H:\Github\WPF-Control.wiki\Help\Working\BuildAssembler.config
   Updating reference topic configurations.
   No conceptual content.  Removing conceptual content components.
-    Last step completed in 00:00:00.0020
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
-Loading configuration...
-SHFB: Warning BE0066: CopyFromIndexComponent: Entries for the key &#39;N:System&#39; occur in both &#39;E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NET\System.xml&#39; and &#39;H:\Github\WPF-Control\Document\Help\Working\reflection.xml&#39;. The last entry will be used.
+<plugIn name="Website Table of Contents Generator" behavior="Before" priority="1000">
+Loading TOC info and adding unique IDs to parent nodes
+</plugIn>Loading configuration...
+SHFB: Warning BE0066: CopyFromIndexComponent: Entries for the key &#39;N:System&#39; occur in both &#39;E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NET\System.xml&#39; and &#39;H:\Github\WPF-Control.wiki\Help\Working\reflection.xml&#39;. The last entry will be used.
 Processing topics...
 SHFB: Warning BE0066: ShowMissingComponent: [N:H.Mvvm] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.AsyncMarkupCommandBase] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.BindingProxy] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.BindingProxy.Data] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [F:H.Mvvm.BindingProxy.DataProperty] Missing &lt;summary&gt; documentation
@@ -146,16 +163,11 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.Commands.InvalidateRequery
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.DisplayBindable`1] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.DisplayBindable`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.DisplayBindable`1.#ctor(`0)] Missing &lt;param name=&quot;t&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayBindable`1.Model] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.DisplayCommand] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.DisplayCommand.#ctor(System.Action{System.Object})] Missing &lt;param name=&quot;action&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.DisplayCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object})] Missing &lt;param name=&quot;execute&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.DisplayCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object})] Missing &lt;param name=&quot;canExecute&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand.Description] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand.GroupName] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand.Icon] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand.Name] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand.Order] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [E:H.Mvvm.DisplayCommand.PropertyChanged] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.DisplayCommand.RaisePropertyChanged(System.String)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.DisplayCommand.RaisePropertyChanged(System.String)] Missing &lt;param name=&quot;propertyName&quot;/&gt; documentation
@@ -169,10 +181,6 @@ SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand`1.GroupName
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand`1.Icon] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand`1.Name] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayCommand`1.Order] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.DisplayMarkupCommandBase] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayMarkupCommandBase.Description] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayMarkupCommandBase.Icon] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.DisplayMarkupCommandBase.Name] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.IDescriptionable] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.IDescriptionable.Description] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.IDesignPresenterBase] Missing &lt;summary&gt; documentation
@@ -238,7 +246,6 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.InvokeCommand.CanExecute(S
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.InvokeCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [E:H.Mvvm.InvokeCommand.CanExecuteChanged] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.InvokeCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.InvokeCommand.GroupName] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.InvokeCommand.IsBusy] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.InvokeCommand.IsEnabled] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.InvokeCommand.IsIndeterminate] Missing &lt;summary&gt; documentation
@@ -261,19 +268,6 @@ SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ITreeNode] Missing &lt;sum
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ITreeNode.IsChecked] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ITreeNode.IsExpanded] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ITreeNode.Visibility] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.MarkupCommandBase] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [E:H.Mvvm.MarkupCommandBase.CanExecuteChanged] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.Execute(System.Object)] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [E:H.Mvvm.MarkupCommandBase.PropertyChanged] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.ProvideValue(System.IServiceProvider)] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.ProvideValue(System.IServiceProvider)] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.ProvideValue(System.IServiceProvider)] Missing &lt;param name=&quot;serviceProvider&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.RaisePropertyChanged(System.String)] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.MarkupCommandBase.RaisePropertyChanged(System.String)] Missing &lt;param name=&quot;propertyName&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ModelBindable`1] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ModelBindable`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.ModelBindable`1.#ctor(`0)] Missing &lt;param name=&quot;t&quot;/&gt; documentation
@@ -282,12 +276,6 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.ModelBindable`1.Filter(Sys
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.ModelBindable`1.Filter(System.String)] Missing &lt;param name=&quot;txt&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.ModelBindable`1.GetModel] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.ModelBindable`1.GetModel] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ModelBindable`1.IsBuzy] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ModelBindable`1.IsEnbled] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ModelBindable`1.Message] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ModelBindable`1.Model] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ModelBindable`1.Value] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ModelBindable`1.Visible] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.RelayCommand] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.RelayCommand.#ctor(System.Action{System.Object})] Missing &lt;param name=&quot;action&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.RelayCommand.#ctor(System.Action{System.Object},System.Predicate{System.Object})] Missing &lt;param name=&quot;execute&quot;/&gt; documentation
@@ -322,7 +310,6 @@ SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.RoutedEventArgs`1.Entity] 
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.SelectBindable`1] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.SelectBindable`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.SelectBindable`1.#ctor(`0)] Missing &lt;param name=&quot;t&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.SelectBindable`1.IsSelected] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.TreeNodeBase`1] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.TreeNodeBase`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.TreeNodeBase`1.#ctor(`0)] Missing &lt;param name=&quot;t&quot;/&gt; documentation
@@ -354,16 +341,10 @@ SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.Attributes.IconAttribute.I
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.Attributes.IDAttribute] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.Attributes.IDAttribute.ID] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [N:H.Mvvm.ViewModels.Base] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ViewModels.Base.Bindable] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.Bindable.CallMethodCommand] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.Bindable.LoadedCommand] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.Bindable.RelayCommand] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ViewModels.Base.BindableBase] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [E:H.Mvvm.ViewModels.Base.BindableBase.PropertyChanged] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.ViewModels.Base.BindableBase.RaisePropertyChanged(System.String)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.ViewModels.Base.BindableBase.RaisePropertyChanged(System.String)] Missing &lt;param name=&quot;propertyName&quot;/&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ViewModels.Base.CommandsBindableBase] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.CommandsBindableBase.Commands] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ViewModels.Base.DesignPresenterBase] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.Background] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.BorderBrush] Missing &lt;summary&gt; documentation
@@ -375,8 +356,6 @@ SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPres
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.HorizontalAlignment] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.HorizontalContentAlignment] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.IsEnabled] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.IsMouseOver] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.IsSelected] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.IsVisible] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.Margin] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.MinHeight] Missing &lt;summary&gt; documentation
@@ -388,17 +367,6 @@ SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPres
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.VerticalAlignment] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.VerticalContentAlignment] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DesignPresenterBase.Width] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ViewModels.Base.DisplayBindableBase] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.Description] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.GroupName] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.Icon] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.ID] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.IsLoaded] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [M:H.Mvvm.ViewModels.Base.DisplayBindableBase.LoadDefault] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.LoadDefaultCommand] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.Name] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.Order] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.DisplayBindableBase.ShortName] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ViewModels.Base.GroupDisplayBindableBase`1] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Mvvm.ViewModels.Base.GroupDisplayBindableBase`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Mvvm.ViewModels.Base.GroupDisplayBindableBase`1.NodeDatas] Missing &lt;summary&gt; documentation
@@ -427,9 +395,17 @@ SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.Authority.ID] M
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.Authority.IsAuthority] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.Authority.Name] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.CancelDialogCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.CancelDialogCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.CancelDialogCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.CancelDialogCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.CancelDialogCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.CancelDialogCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.CancelDialogCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.CloseDialogCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.CloseDialogCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.CloseDialogCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.CloseDialogCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.CloseDialogCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.CloseDialogCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.CloseDialogCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.DbIoc] Missing &lt;summary&gt; documentation
@@ -442,12 +418,21 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DbIoc.GetServic
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DbIoc.Rebuild] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.DbIoc.Services] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.DeleteCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.DeleteCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.DeleteCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.DeleteCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.DeleteCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.DeleteCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.DeleteCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.DeleteCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DeleteCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DeleteCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DeleteCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DeleteCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DeleteCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.DialogCommandBase] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.DialogCommandBase] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.DialogCommandBase] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.DialogExtension] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DialogExtension.Cancel(H.Services.Common.IDialog)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.DialogExtension.Cancel(H.Services.Common.IDialog)] Missing &lt;returns&gt; documentation
@@ -793,6 +778,13 @@ SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.IocMessage.Wind
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.IocProject] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.IocProject] Unknown reference link target &#39;T:H.Iocable.Ioc`1&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.IocSaveAllCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.IocSaveAllCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.IocSaveAllCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.IocSaveAllCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.IocSaveAllCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.IocSaveAllCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.IocSaveAllCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.IocSaveAllCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.IocSaveAllCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.IocSaveAllCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.IocSaveAllCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1114,6 +1106,9 @@ SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.LazyInstance`1]
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.LazyInstance`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [F:H.Services.Common.LazyInstance`1.Instance] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.MessageCommandBase] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.MessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.MessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.MessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.MessageCommandBase.Message] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.NotifyBalloonIcon] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ProjectExtension] Missing &lt;summary&gt; documentation
@@ -1185,7 +1180,17 @@ SHFB: Warning BE0066: ShowMissingComponent: [F:H.Services.Common.SettingGroupNam
 SHFB: Warning BE0066: ShowMissingComponent: [F:H.Services.Common.SettingGroupNames.GroupStyle] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [F:H.Services.Common.SettingGroupNames.GroupSystem] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowAboutCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowAboutCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowAboutCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowAboutCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1194,6 +1199,13 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowCommand.Exe
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowCommand.Presnter] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowDeleteProjectCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDeleteProjectCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDeleteProjectCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDeleteProjectCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDeleteProjectCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDeleteProjectCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowDeleteProjectCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowDeleteProjectCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDeleteProjectCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDeleteProjectCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDeleteProjectCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1201,18 +1213,34 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDeleteProje
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDeleteProjectCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDeleteProjectCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowDialogCommandBase] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogCommandBase] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogCommandBase] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogCommandBase] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowDialogCommandBase.DialogButton] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowDialogCommandBase.Height] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowDialogCommandBase.Title] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowDialogCommandBase.Transitionable] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowDialogCommandBase.Width] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowDialogNoticeMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDialogNoticeMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDialogNoticeMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowDialogSnackMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowDialogSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDialogSnackMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowDialogSnackMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowEditCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowEditCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowEditCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowEditCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowEditCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowEditCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowEditCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowEditCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowEditCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowEditCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowEditCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1222,32 +1250,65 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowEditCommand
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowEditCommand.UseModelState] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowEditCommand.Value] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowEditProjectCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowEditProjectCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowEditProjectCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowEditProjectCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowEditProjectCommand.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowEditProjectCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowEditProjectCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowErrorNoticeMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowErrorNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowErrorNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowErrorNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowErrorNoticeMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowErrorNoticeMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowErrorSnackMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowErrorSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowErrorSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowErrorSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowErrorSnackMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowErrorSnackMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowFatalNoticeMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowFatalNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowFatalNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowFatalNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowFatalNoticeMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowFatalNoticeMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowFatalSnackMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowFatalSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowFatalSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowFatalSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowFatalSnackMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowFatalSnackMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowGuideCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowGuideCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowGuideCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowGuideCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowGuideCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowGuideCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowGuideCommand.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowGuideCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowGuideCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowInfoNoticeMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowInfoNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowInfoNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowInfoNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowInfoNoticeMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowInfoNoticeMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowInfoSnackMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowInfoSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowInfoSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowInfoSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowInfoSnackMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowInfoSnackMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowIocCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowIocCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowIocCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1257,6 +1318,13 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommand.
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowIocCommand.Type] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowIocCommandBase`1] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowIocCommandBase`1] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommandBase`1] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommandBase`1] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommandBase`1] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommandBase`1] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowIocCommandBase`1] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowIocCommandBase`1] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowIocCommandBase`1] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommandBase`1.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommandBase`1.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommandBase`1.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1264,6 +1332,13 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommandB
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommandBase`1.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowIocCommandBase`1.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowMessageCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowMessageCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowMessageCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowMessageCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowMessageCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowMessageCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowMessageCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1271,19 +1346,42 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowMessageComm
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowMessageCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowMessageCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowNewProjectCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNewProjectCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNewProjectCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNewProjectCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowNewProjectCommand.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowNewProjectCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowNewProjectCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowNoticeMessageCommandBase] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNoticeMessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNoticeMessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNoticeMessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNoticeMessageCommandBase] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowNoticeMessageCommandBase] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowNoticeMessageCommandBase.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowNoticeMessageCommandBase.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowNoticeMessageCommandBase.Message] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowNotImplementedCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNotImplementedCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNotImplementedCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowNotImplementedCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowOpenFilePathableDialog] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenFilePathableDialog] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenFilePathableDialog] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenFilePathableDialog] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenFilePathableDialog] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowOpenFilePathableDialog] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenFilePathableDialog.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenFilePathableDialog.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenFilePathableDialog.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowOpenProjectCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenProjectCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenProjectCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenProjectCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenProjectCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowOpenProjectCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowOpenProjectCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowOpenProjectCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenProjectCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenProjectCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenProjectCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1291,24 +1389,48 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenProject
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenProjectCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowOpenProjectCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowPercentCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowPercentCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowPercentCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowPercentCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowPercentCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowPercentCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowPercentCommand.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowPercentCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowPercentCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowProgressNoticeMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProgressNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProgressNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProgressNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowProgressNoticeMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowProgressNoticeMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowProgressSnackMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProgressSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProgressSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProgressSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowProgressSnackMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowProgressSnackMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowProjectCommandBase] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProjectCommandBase] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProjectCommandBase] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowProjectCommandBase] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowProjectCommandBase.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowProjectCommandBase.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowProjectCommandBase.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowSaveProjectCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSaveProjectCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSaveProjectCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSaveProjectCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProjectCommand.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProjectCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProjectCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowSaveProjectsCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSaveProjectsCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSaveProjectsCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSaveProjectsCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSaveProjectsCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSaveProjectsCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowSaveProjectsCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowSaveProjectsCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProjectsCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProjectsCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProjectsCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1316,27 +1438,56 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProject
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProjectsCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSaveProjectsCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowSnackMessageCommandBase] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSnackMessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSnackMessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSnackMessageCommandBase] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSnackMessageCommandBase] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowSnackMessageCommandBase] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSnackMessageCommandBase.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSnackMessageCommandBase.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowSnackMessageCommandBase.Message] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowStringCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowStringCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowStringCommand.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowStringCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowStringCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowStringCommand.Format] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowStringNoticeMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowStringNoticeMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowStringNoticeMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowStringSnackMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowStringSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowStringSnackMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowStringSnackMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowSuccessNoticeMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSuccessNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSuccessNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSuccessNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSuccessNoticeMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSuccessNoticeMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowSuccessSnackMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSuccessSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSuccessSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowSuccessSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSuccessSnackMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowSuccessSnackMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowTabEditCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowTabEditCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowTabEditCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowTabEditCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowTabEditCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowTabEditCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowTabEditCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowTabEditCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowTabEditCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowTabEditCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowTabEditCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1347,6 +1498,13 @@ SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowTabEditComm
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowTabEditCommand.UseModelState] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowTabEditCommand.Value] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowViewCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowViewCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowViewCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowViewCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowViewCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowViewCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowViewCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.CanExecute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowViewCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowViewCommand.CanExecute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowViewCommand.CanExecute(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowViewCommand.CanExecute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
@@ -1355,16 +1513,31 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowViewCommand
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowViewCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [P:H.Services.Common.ShowViewCommand.Value] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowWaitCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWaitCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWaitCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWaitCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWaitCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.ShowWaitCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.ExecuteAsync(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowWaitCommand.ExecuteAsync(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowWaitCommand.ExecuteAsync(System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowWaitCommand.ExecuteAsync(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowWarnNoticeMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWarnNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWarnNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWarnNoticeMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowWarnNoticeMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowWarnNoticeMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.ShowWarnSnackMessageCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWarnSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWarnSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.ShowWarnSnackMessageCommand] Unknown reference link target &#39;T:H.Mvvm.DisplayMarkupCommandBase&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowWarnSnackMessageCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.ShowWarnSnackMessageCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.SumitDialogCommand] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.SumitDialogCommand] Unknown reference link target &#39;T:H.Mvvm.MarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.SumitDialogCommand] Unknown reference link target &#39;T:H.Mvvm.AsyncMarkupCommandBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:H.Services.Common.SumitDialogCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:H.Services.Common.SumitDialogCommand] Unknown reference link target &#39;M:H.Mvvm.AsyncMarkupCommandBase.Execute(System.Object)&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.SumitDialogCommand.Execute(System.Object)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:H.Services.Common.SumitDialogCommand.Execute(System.Object)] Missing &lt;param name=&quot;parameter&quot;/&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [T:H.Services.Common.TextJsonMetaSettingService] Missing &lt;summary&gt; documentation
@@ -1394,44 +1567,71 @@ SHFB: Warning BE0066: ShowMissingComponent: [T:System.IApplicationBuilder] Missi
 SHFB: Warning BE0066: ShowMissingComponent: [T:System.IChartDataProvider] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:System.IChartDataProvider.GetData] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:System.IChartDataProvider.GetData] Missing &lt;returns&gt; documentation
-Processed 1350 topic(s)
-1274 warning(s)
+Processed 1237 topic(s)
+1421 warning(s)
 CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 11 of 15.
 CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
-    Last step completed in 00:00:03.1468
+<plugIn name="Website Table of Contents Generator" behavior="After" priority="1000">
+Generating TOC fragment files
+</plugIn>    Last step completed in 00:00:03.2904
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
-E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertCaution.png -&gt; H:\Github\WPF-Control\Document\Help\Working\Output\Markdown\media\AlertCaution.png
-E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertLanguage.png -&gt; H:\Github\WPF-Control\Document\Help\Working\Output\Markdown\media\AlertLanguage.png
-E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertNote.png -&gt; H:\Github\WPF-Control\Document\Help\Working\Output\Markdown\media\AlertNote.png
-E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertSecurity.png -&gt; H:\Github\WPF-Control\Document\Help\Working\Output\Markdown\media\AlertSecurity.png
-E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertToDo.png -&gt; H:\Github\WPF-Control\Document\Help\Working\Output\Markdown\media\AlertToDo.png
-E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\MarkdownContent\_Footer.md -&gt; H:\Github\WPF-Control\Document\Help\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.0020
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\bulma.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.css.map -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\bulma.css.map
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.min.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\bulma.min.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\font-awesome.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\font-awesome.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\font-awesome.min.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\font-awesome.min.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\ja-JP.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\ja-JP.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\ko-KR.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\ko-KR.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\presentationStyle.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\presentationStyle.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\vs.min.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\vs.min.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\zh-CN.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\zh-CN.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\zh-TW.css -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\css\zh-TW.css
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\icons\favicon.ico -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\icons\favicon.ico
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\clipboard.min.js -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\scripts\clipboard.min.js
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\highlight.min.js -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\scripts\highlight.min.js
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\jquery-3.5.1.min.js -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\scripts\jquery-3.5.1.min.js
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\presentationStyle.js -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\scripts\presentationStyle.js
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-brands-400.ttf -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\webfonts\fa-brands-400.ttf
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-brands-400.woff2 -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\webfonts\fa-brands-400.woff2
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-regular-400.ttf -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\webfonts\fa-regular-400.ttf
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-regular-400.woff2 -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\webfonts\fa-regular-400.woff2
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-solid-900.ttf -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\webfonts\fa-solid-900.ttf
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-solid-900.woff2 -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\webfonts\fa-solid-900.woff2
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-v4compatibility.ttf -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\webfonts\fa-v4compatibility.ttf
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-v4compatibility.woff2 -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\webfonts\fa-v4compatibility.woff2
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\GeneralError.html -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\GeneralError.html
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\index.html -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\index.html
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\PageNotFound.html -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\PageNotFound.html
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\search.html -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\search.html
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.aspx -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\SearchHelp.aspx
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.inc.php -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\SearchHelp.inc.php
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.php -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\SearchHelp.php
+E:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\Web.Config -&gt; H:\Github\WPF-Control.wiki\Help\Working\Output\Website\Web.Config
+    Last step completed in 00:00:00.0106
 </buildStep>
-<buildStep step="GenerateHelpProject">
-Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0000
+<buildStep step="GenerateFullTextIndex">
+Generating full-text index for the website...
+
+    Last step completed in 00:00:00.2249
 </buildStep>
-<buildStep step="CompilingHelpFile">
-Generating markdown content...
-500 topics generated
-1000 topics generated
-Finished generating 1350 topics
-Copying content to output folder...
+<buildStep step="CopyingWebsiteFiles">
+Copying website files to output folder...
+
 Copied 500 files
 Copied 1000 files
-Finished copying 1358 files
-    Last step completed in 00:00:00.7894
+Copied 1500 files
+Copied 1817 files for the website content
+    Last step completed in 00:00:00.3990
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.1056
+    Last step completed in 00:00:00.1400
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 2025/3/15 23:20:38.  Total time: 00:00:05.0651
+Build completed successfully at 2025/3/15 23:59:35.  Total time: 00:00:05.0742
 
 </buildStep>
 </shfbBuild>
